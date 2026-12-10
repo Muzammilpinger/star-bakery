@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <p>North Star Bakery</p>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1>Contact and Preorders</h1>
+    <section>
+      <h2>Location and hours</h2>
+      <p>Find us at 18 Maple Street, next to Maple Park.</p>
+      <ul>
+        <li>Tuesday to Friday, 7 am to 3 pm</li>
+        <li>Saturday, 8 am to 2 pm</li>
+        <li>Sunday and Monday, closed</li>
+      </ul>
+    </section>
+    <section id="request">
+      <h2>Send a preorder request or ask a question</h2>
+      <p>Pick a date for preorders. Use sample details in this form.</p>
+      <form action="contact.html#request" method="get">
+        <fieldset>
+          <legend>Contact details</legend>
+          <p><label for="name">Name (required)</label><br>
+            <input id="name" name="name" autocomplete="name" required></p>
+          <p><label for="email">Email (required)</label><br>
+            <input id="email" name="email" type="email"
+              autocomplete="email" required></p>
+        </fieldset>
+        <fieldset>
+          <legend>Bakery request</legend>
+          <p><label for="kind">Request type (required)</label><br>
+            <select id="kind" name="kind" required>
+              <option value="">Choose a request type</option>
+              <option value="preorder">Preorder</option>
+              <option value="question">General question</option>
+            </select></p>
+          <p><label for="pickup">Pickup date (for preorders)</label><br>
+            <input id="pickup" name="pickup" type="date"></p>
+          <p><label for="details">Items or question (required)</label><br>
+            <textarea id="details" name="details" rows="4" cols="30"
+              maxlength="1000" required></textarea></p>
+          <p><label for="allergies">Allergy notes (optional)</label><br>
+            <textarea id="allergies" name="allergies" rows="3"
+              cols="30" maxlength="500"></textarea></p>
+        </fieldset>
+        <p><button type="submit">Check request</button></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>North Star Bakery, 18 Maple Street</p>
+  </footer>
+</body>
+</html>

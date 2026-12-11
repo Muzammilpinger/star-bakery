@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Products | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -22,7 +23,7 @@
     <h1>Bakery Products</h1>
     <p>Browse our bread, pastries, and cakes, then contact us to
       request a pickup. Prices are in US dollars.</p>
-    <section>
+    <section class="product-card" data-product-id="signature-loaf">
       <h2>Breads</h2>
       <p>Country sourdough and seeded sandwich loaves, $6–$12.</p>
       <figure>
@@ -31,16 +32,33 @@
         <figcaption>Signature Loaf, our country sourdough,
           baked with a crackly crust for thick slices of toast.</figcaption>
       </figure>
+      <button class="favorite-button" type="button"
+        data-product-id="signature-loaf">Add Signature Loaf to favorites</button>
     </section>
-    <section>
+    <section class="product-card" data-product-id="pastry-box">
       <h2>Pastries and cookies</h2>
       <p>Butter croissants, seasonal fruit pastries, and assorted
         cookies, $2–$6 per item.</p>
+      <button class="favorite-button" type="button"
+        data-product-id="pastry-box">Add Pastry Box to favorites</button>
     </section>
-    <section>
+    <section class="product-card" data-product-id="celebration-cake">
       <h2>Celebration cakes</h2>
       <p>Vanilla or chocolate layer cakes, $28–$58 depending on
         size. Ask about pickup dates before planning your event.</p>
+      <button class="favorite-button" type="button"
+        data-product-id="celebration-cake">Add Celebration Cake to favorites</button>
+    </section>
+    <section class="favorites-panel" aria-labelledby="favorites-heading">
+      <h2 id="favorites-heading">Your bakery favorites</h2>
+      <p id="favorites-status" class="status-message" aria-live="polite">
+        You have not saved any favorites yet.
+      </p>
+      <ul id="favorites-list"></ul>
+      <div class="button-row">
+        <button id="clear-favorites" type="button">Clear favorites</button>
+        <a class="button-link" href="contact.html#request">Use favorites in a preorder</a>
+      </div>
     </section>
     <p><a href="contact.html#request">Request a bakery preorder</a></p>
   </main>

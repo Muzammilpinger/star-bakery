@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact | North Star Bakery</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <header>
@@ -32,33 +33,47 @@
     <section id="request">
       <h2>Send a preorder request or ask a question</h2>
       <p>Pick a date for preorders. Use sample details in this form.</p>
-      <form action="contact.html#request" method="get">
+      <form id="bakery-request-form" action="contact.html#request" method="get" novalidate>
         <fieldset>
           <legend>Contact details</legend>
           <p><label for="name">Name (required)</label><br>
-            <input id="name" name="name" autocomplete="name" required></p>
+            <input id="name" name="name" autocomplete="name"
+              aria-describedby="name-error" required><br>
+            <span class="field-error" id="name-error"></span></p>
           <p><label for="email">Email (required)</label><br>
             <input id="email" name="email" type="email"
-              autocomplete="email" required></p>
+              autocomplete="email" aria-describedby="email-error" required><br>
+            <span class="field-error" id="email-error"></span></p>
         </fieldset>
         <fieldset>
           <legend>Bakery request</legend>
           <p><label for="kind">Request type (required)</label><br>
-            <select id="kind" name="kind" required>
+            <select id="kind" name="kind" aria-describedby="kind-error" required>
               <option value="">Choose a request type</option>
               <option value="preorder">Preorder</option>
               <option value="question">General question</option>
-            </select></p>
+            </select><br>
+            <span class="field-error" id="kind-error"></span></p>
           <p><label for="pickup">Pickup date (for preorders)</label><br>
             <input id="pickup" name="pickup" type="date"></p>
           <p><label for="details">Items or question (required)</label><br>
             <textarea id="details" name="details" rows="4" cols="30"
-              maxlength="1000" required></textarea></p>
+              maxlength="1000" minlength="10" aria-describedby="details-error"
+              required></textarea><br>
+            <span class="field-error" id="details-error"></span></p>
           <p><label for="allergies">Allergy notes (optional)</label><br>
             <textarea id="allergies" name="allergies" rows="3"
               cols="30" maxlength="500"></textarea></p>
         </fieldset>
+        <div id="saved-favorites-note" class="saved-data-note" hidden>
+          <p><strong>Saved favorites found:</strong>
+            <span id="saved-favorites-text"></span></p>
+          <button id="add-favorites-to-request" type="button">
+            Add saved favorites to request
+          </button>
+        </div>
         <p><button type="submit">Check request</button></p>
+        <p id="form-status" class="form-status" aria-live="polite"></p>
       </form>
     </section>
   </main>

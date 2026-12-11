@@ -14,6 +14,12 @@ A four page website for North Star Bakery, a small neighborhood bakery near Mapl
 - Two fonts: Georgia and Arial
 - Mobile first layout using Flexbox, with a media query at 768px for larger screens
 
+## Touchstone 4 interactivity
+- Product favorites update dynamically on the Products page
+- Favorite product IDs and contact details are saved with localStorage
+- The Contact form validates the name, email, request type, and request details
+- JavaScript behavior is organized in script.js with focused functions, arrays, and objects
+
 ## Images and audio
 The bakery images and audio are stored in the Bakery_c folder using the file names referenced in the HTML.
 

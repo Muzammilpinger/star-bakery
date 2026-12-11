@@ -229,6 +229,78 @@ button {
 
 button:hover { background: var(--navy); color: var(--cream); }
 
+/* Touchstone 4: favorites, stored data, and validation feedback */
+.favorite-button {
+  width: 100%;
+  margin-top: 1rem;
+}
+
+.product-card.is-favorite {
+  box-shadow: 0 0 0 4px var(--gold);
+}
+
+.favorites-panel {
+  flex-basis: 100%;
+}
+
+#favorites-list:empty { display: none; }
+
+#favorites-list li { margin-bottom: 0.35rem; }
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+  margin-top: 1rem;
+}
+
+.button-link {
+  display: inline-block;
+  padding: 0.7rem 1rem;
+  color: var(--navy);
+  background: var(--gold);
+  border: 2px solid var(--navy);
+  border-radius: 4px;
+  text-decoration: none;
+}
+
+.field-error {
+  display: block;
+  min-height: 1.5rem;
+  color: #8A1C1C;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: #8A1C1C;
+  box-shadow: 0 0 0 2px #F2C7C7;
+}
+
+.saved-data-note {
+  padding: 1rem;
+  background: var(--cream);
+  border: 2px dashed var(--gold);
+  border-radius: 4px;
+}
+
+.saved-data-note p { margin-top: 0; }
+
+.form-status {
+  min-height: 1.5rem;
+  font-weight: bold;
+}
+
+.form-status.success {
+  padding: 0.75rem;
+  color: var(--navy);
+  background: #E5F3DF;
+  border-left: 5px solid #3C7A2B;
+}
+
 /* Footer */
 footer {
   background: var(--navy);

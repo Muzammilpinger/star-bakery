@@ -15,4 +15,6 @@ A four page website for North Star Bakery, a small neighborhood bakery near Mapl
 - Mobile first layout using Flexbox, with a media query at 768px for larger screens
 
 ## Images and audio
-Place the bakery images and welcome audio in the Bakery_c folder using the file names referenced in the HTML.
+The bakery images and audio are stored in the Bakery_c folder using the file names referenced in the HTML.
+
+The 22-second bakery ambience excerpt comes from "Cafe ambiance" by Marble Toast on Wikimedia Commons. The original human-recorded audio is dedicated to the public domain under CC0 1.0: https://commons.wikimedia.org/wiki/File:Cafe_ambiance.ogg
